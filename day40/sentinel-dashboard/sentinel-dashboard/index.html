@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sentinel 항공 엔진 예지보전 대시보드. NASA C-MAPSS FD004 시뮬레이션 데이터.">
+  <title>Sentinel · 항공 엔진 예지보전</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+  <aside class="sidebar">
+    <a class="brand" href="#overview"><span class="brand-icon" data-icon="brand"></span><span>Sentinel<small>FLEET MONITORING</small></span></a>
+    <nav aria-label="메인 메뉴">
+      <p class="nav-label">운영</p>
+      <a href="#overview" data-nav="overview"><span data-icon="grid"></span>운영 현황</a>
+      <a href="#fleet" data-nav="fleet"><span data-icon="engine"></span>엔진 목록</a>
+      <a href="#alerts" data-nav="alerts"><span data-icon="bell"></span>이상 알림<span id="nav-count" class="nav-count"></span></a>
+      <a href="#plan" data-nav="plan"><span data-icon="calendar"></span>정비 계획</a>
+    </nav>
+    <div class="side-foot"><span class="dataset-icon" data-icon="database"></span><div><strong>C-MAPSS FD004</strong><small>시뮬레이션 데이터</small></div></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar">
+      <div class="breadcrumb"><span data-icon="layers"></span><span>항공 엔진 예지보전</span><span class="slash">/</span><strong id="crumb">운영 현황</strong></div>
+      <div class="top-actions"><span class="demo"><i></i>데모 모드</span><a class="icon-button" href="#alerts" aria-label="이상 알림"><span data-icon="bell"></span><i id="top-dot"></i></a></div>
+    </header>
+    <main id="main"></main>
+  </div>
+  <dialog id="detail"></dialog>
+  <div id="toast" class="toast" role="status"></div>
+</body>
+</html>
